@@ -1,0 +1,31 @@
+body {
+    background-color: #f5f5f5;
+    color: #4d4d4d;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.todo-header {
+    font-size: 80px;
+    color: rgba(175, 47, 47, 0.15);
+    font-weight: 100;
+}
+
+.todo-card {
+    max-width: 500px;
+    background: white;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.todo-item .delete-icon {
+    display: none;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.todo-item:hover .delete-icon {
+    display: block;
+}
